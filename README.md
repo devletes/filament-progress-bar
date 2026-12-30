@@ -17,7 +17,7 @@ Reusable progress bar components for Filament 5 tables and infolists.
 
 ## Requirements
 
-- PHP `^8.2`
+- PHP `^8.3`
 - Filament `^5.0`
 
 ## Installation
